@@ -1,7 +1,7 @@
 {
     "name": "Auto-generated JSON TDLib API",
     "version": "1.8.71",
-    "commit": "https://github.com/tdlib/td/commit/f10611ee1f03f91ddae8185483a1ccfd3d664668",
+    "commit": "https://github.com/tdlib/td/commit/fb93d53452290a7d3baa471e0e527e2a81e3411d",
     "classes": {
         "ActiveStoryState": {
             "description": "Describes state of active stories posted by a chat",
@@ -16242,7 +16242,7 @@
             "type": "InputInvoice"
         },
         "inputMessageAnimation": {
-            "description": "An animation message (GIF-style).",
+            "description": "An animation message (GIF-style)",
             "args": {
                 "animation": {
                     "description": "The animation to be sent",
@@ -21064,7 +21064,7 @@
             "type": "MessageContent"
         },
         "messageAnimation": {
-            "description": "An animation message (GIF-style).",
+            "description": "An animation message (GIF-style)",
             "args": {
                 "animation": {
                     "description": "The animation description",
@@ -28655,7 +28655,7 @@
             "type": "PublicPostSearchLimits"
         },
         "pushMessageContentAnimation": {
-            "description": "An animation message (GIF-style).",
+            "description": "An animation message (GIF-style)",
             "args": {
                 "animation": {
                     "description": "Message content; may be null",
@@ -58043,7 +58043,7 @@
             "type": "Ok"
         },
         "setChatMessageAutoDeleteTime": {
-            "description": "Changes the message auto-delete or self-destruct (for secret chats) time in a chat. Requires can_change_info administrator right in basic groups, supergroups, and channels. Message auto-delete time can't be changed in a chat with the current user (Saved Messages) and the chat 777000 (Telegram).",
+            "description": "Changes the message auto-delete or self-destruct (for secret chats) time in a chat. Requires can_change_info administrator right in basic groups, supergroups, and channels. Message auto-delete time can't be changed in a chat with the current user (Saved Messages) and the chat 777000 (Telegram)",
             "args": {
                 "chat_id": {
                     "description": "Chat identifier",
@@ -61522,6 +61522,21 @@
             "writable": false,
             "description": "If true, new chats from unknown users can be automatically archived and muted via archiveChatListSettings"
         },
+        "can_buy_on_chain_fixed_price_gifts": {
+            "type": "Bool",
+            "writable": false,
+            "description": "Since TDLib 1.8.71. If true, then the current user can buy upgraded gifts that are sold on-chain using a fixed-price sale contract"
+        },
+        "can_buy_on_chain_gifts": {
+            "type": "Bool",
+            "writable": false,
+            "description": "Since TDLib 1.8.71. If true, then the current user can buy upgraded gifts that are sold on-chain on Fragment"
+        },
+        "can_craft_with_minted_first_gift": {
+            "type": "Bool",
+            "writable": false,
+            "description": "Since TDLib 1.8.71. If true, then a minted gift can be used as the first gift for crafting"
+        },
         "can_enable_paid_messages": {
             "type": "Bool",
             "writable": false,
@@ -61541,6 +61556,11 @@
             "type": "Bool",
             "writable": false,
             "description": "Since TDLib 1.8.34. If true, the current weather must be preloaded before adding the media area to the story. Otherwise, weather must be loaded only after the user has chosen weather media area."
+        },
+        "can_recognize_speech": {
+            "type": "Bool",
+            "writable": false,
+            "description": "Since TDLib 1.8.71. If true, then the current user can recognize speech in audio files without the speech recognition trial"
         },
         "can_set_new_chat_privacy_settings": {
             "type": "Bool",
@@ -61796,11 +61816,6 @@
             "type": "int64",
             "writable": false,
             "description": "Since TDLib 1.8.24. The maximum number of additional chats that can be added to a giveaway"
-        },
-        "gram_top_up_url": {
-            "type": "string",
-            "writable": false,
-            "description": "Since TDLib 1.8.65. The URL that can be used to top up TON Gram balance of the current user"
         },
         "group_anonymous_bot_user_id": {
             "type": "int64",
@@ -62106,6 +62121,26 @@
             "type": "int64",
             "writable": false,
             "description": "Since TDLib 1.8.68. The maximum number of bots with a secondary username that can be owned by a Premium user"
+        },
+        "select_gift_resale_gram_filter_by_default": {
+            "type": "Bool",
+            "writable": false,
+            "description": "Since TDLib 1.8.71. If true, then the filter for gifts that can be bought using TON Grams must be selected by default in the list of gifts for resale"
+        },
+        "select_gift_resale_star_filter_by_default": {
+            "type": "Bool",
+            "writable": false,
+            "description": "Since TDLib 1.8.71. If true, then the filter for gifts that can be bought using Telegram Stars must be selected by default in the list of gifts for resale"
+        },
+        "show_gift_resale_gram_filter": {
+            "type": "Bool",
+            "writable": false,
+            "description": "Since TDLib 1.8.71. If true, then the filter for gifts that can be bought using TON Grams must be shown in the list of gifts for resale"
+        },
+        "show_gift_resale_star_filter": {
+            "type": "Bool",
+            "writable": false,
+            "description": "Since TDLib 1.8.71. If true, then the filter for gifts that can be bought using Telegram Stars must be shown in the list of gifts for resale"
         },
         "show_message_edit_date_by_default": {
             "type": "Bool",
