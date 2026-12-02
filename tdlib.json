@@ -1,7 +1,7 @@
 {
     "name": "Auto-generated JSON TDLib API",
     "version": "1.8.71",
-    "commit": "https://github.com/tdlib/td/commit/fb93d53452290a7d3baa471e0e527e2a81e3411d",
+    "commit": "https://github.com/tdlib/td/commit/d18edaa2992e9caf2968d44b5fb8bec52ebd1e66",
     "classes": {
         "ActiveStoryState": {
             "description": "Describes state of active stories posted by a chat",
@@ -10722,8 +10722,8 @@
                     "type": "chatNotificationSettings"
                 },
                 "photo": {
-                    "description": "Photo of the community",
-                    "is_optional": false,
+                    "description": "Photo of the community; may be null",
+                    "is_optional": true,
                     "type": "chatPhoto"
                 }
             },
@@ -19966,8 +19966,8 @@
             "description": "The link is a link to an app in the App Store or on Google Play",
             "args": {
                 "photo": {
-                    "description": "Photo for the app",
-                    "is_optional": false,
+                    "description": "Photo for the app; may be null",
+                    "is_optional": true,
                     "type": "photo"
                 }
             },
@@ -32002,8 +32002,8 @@
                     "type": "Bool"
                 },
                 "photo": {
-                    "description": "Subscription invoice photo",
-                    "is_optional": false,
+                    "description": "Subscription invoice photo; may be null",
+                    "is_optional": true,
                     "type": "photo"
                 },
                 "title": {
