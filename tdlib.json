@@ -1,7 +1,7 @@
 {
     "name": "Auto-generated JSON TDLib API",
     "version": "1.8.72",
-    "commit": "https://github.com/tdlib/td/commit/13dc0eb1222c037858df722cb0141ec436bb23b2",
+    "commit": "https://github.com/tdlib/td/commit/ba53e6aefe05047ca11c476bfad519c5d580e7d5",
     "classes": {
         "ActiveStoryState": {
             "description": "Describes state of active stories posted by a chat",
@@ -38609,7 +38609,7 @@
                     "type": "Bool"
                 },
                 "community_id": {
-                    "description": "Identifier of the community to which the chat with the bot was added; for bots only",
+                    "description": "Identifier of the community to which the bot was added; 0 if none",
                     "is_optional": false,
                     "type": "int53"
                 },
@@ -62526,6 +62526,11 @@
             "writable": false,
             "description": "Since TDLib 1.8.71. If true, then the current user can recognize speech in audio files without the speech recognition trial"
         },
+        "can_send_on_chain_gift_purchase_offers": {
+            "type": "Bool",
+            "writable": false,
+            "description": "Since TDLib 1.8.72. If true, then the current user can send on-chain offers to purchase upgraded gifts for TON Grams"
+        },
         "can_set_new_chat_privacy_settings": {
             "type": "Bool",
             "writable": false,
@@ -62545,6 +62550,11 @@
             "type": "Bool",
             "writable": false,
             "description": "Since TDLib 1.8.68. If true, then the current user can use TON Wallet"
+        },
+        "can_use_ton_wallet_staking": {
+            "type": "Bool",
+            "writable": false,
+            "description": "Since TDLib 1.8.72. If true, then the current user can stake TON Grams from their TON wallet"
         },
         "can_withdraw_chat_revenue": {
             "type": "Bool",
@@ -62721,6 +62731,11 @@
             "writable": false,
             "description": "Since TDLib 1.8.65. The amount of TON Grams received by the user for each 1000 Grams paid for gifts bought from them"
         },
+        "gift_resale_search_gift_count_max": {
+            "type": "int64",
+            "writable": false,
+            "description": "Since TDLib 1.8.72. The maximum number of regular gifts that can be specified simultaneously in searchGiftsForResale"
+        },
         "gift_resale_star_count_max": {
             "type": "int64",
             "writable": false,
@@ -62826,6 +62841,11 @@
             "writable": true,
             "description": "If true, sensitive content will be shown on all user devices. getOption needs to be called explicitly to fetch the latest value of the option, changed from another device"
         },
+        "is_newsfeed_available": {
+            "type": "Bool",
+            "writable": false,
+            "description": "Since TDLib 1.8.72. If true, then the newsfeed is available for the current user"
+        },
         "is_paid_reaction_anonymous": {
             "type": "Bool",
             "writable": true,
@@ -62900,6 +62920,11 @@
             "type": "int64",
             "writable": false,
             "description": "Identifier of the current user"
+        },
+        "need_premium_for_newsfeed": {
+            "type": "Bool",
+            "writable": false,
+            "description": "Since TDLib 1.8.72. If true, then the newsfeed can be used only by Telegram Premium users"
         },
         "notification_group_count_max": {
             "type": "int64",
@@ -63190,16 +63215,6 @@
             "type": "string",
             "writable": false,
             "description": "Identifier of the language pack, suggested for the user by the server"
-        },
-        "suggested_post_gram_cent_count_max": {
-            "type": "int64",
-            "writable": false,
-            "description": "Since TDLib 1.8.65. The maximum price of a suggested post in TON Gram cents"
-        },
-        "suggested_post_gram_cent_count_min": {
-            "type": "int64",
-            "writable": false,
-            "description": "Since TDLib 1.8.65. The minimum price of a suggested post in TON Gram cents"
         },
         "suggested_post_gram_earnings_per_mille": {
             "type": "int64",
